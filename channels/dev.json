@@ -1,13 +1,13 @@
 {
-  "version": "0.1.0-beta.8",
+  "version": "0.1.0-beta.8.dev.1",
   "channel": "dev",
-  "published": "2026-12-01T22:44:35Z",
+  "published": "2026-12-03T12:51:32Z",
   "min_version": "",
-  "notes_url": "https://github.com/inferius/MagnumOpus-releases/releases/tag/v0.1.0-beta.8",
-  "notes": "### Nove\n- **Nahlásit chybu přímo z aplikace**: hlavní nabídka -> **Nahlásit chybu…** (také odkaz\n  v okně O aplikaci, příkaz v paletě a v beta a vývojových verzích ikona brouka v liště\n  záložek) otevře dialog s názvem, popisem a přílohami: údaje o aplikaci a systému, poslední\n  pád a snímek okna aplikace (výchozí vypnutý, vidí ho jen vývojář). **Zobrazit** ukáže přesně\n  to, co se odešle; cesty, jména souborů a jméno uživatele se z příloh odstraní. Hlášení je\n  veřejné na GitHubu, po odeslání dostanete číslo a odkaz na stránku sledování na webu. Bez\n  připojení jde hlášení zkusit znovu, odeslat později (odejde při dalším startu) nebo otevřít\n  předvyplněné na GitHubu.\n- **Hlášení po pádu**: když spadne nebo zamrzne kterákoli aplikace MagnumOpus (i prohlížeč,\n  porovnání, kopírování nebo pomocný proces náhledů), Explorer se při dalším startu nebo při\n  aktivaci okna zeptá, zda chybu odeslat. Pozná to ze záznamů aplikací a z Protokolu událostí\n  Windows, bez důkazu se neptá. Stejné pády se slučují do jednoho hlášení; když je chyba\n  v novější verzi opravená, dialog nabídne aktualizaci. Dotaz vypne **Nikdy se neptat** nebo",
+  "notes_url": "https://github.com/inferius/MagnumOpus-releases/releases/tag/v0.1.0-beta.8.dev.1",
+  "notes": "### Nove\n\n- **Tažení podržené nad kartou kartu otevře**: když táhnete soubory (uvnitř okna, z Průzkumníka Windows nebo z jiné aplikace) a podržíte ukazatel asi 0,7 s nad kartou, která není aktivní, karta se přepne, jako ve Windows; tažení pokračuje a soubory jde pustit do seznamu té karty. Odjetí před uplynutím času čekání vynuluje a přepnutí nepotřebuje pohyb myši. Sbalená složka stromu se otevírá jako dosud, se stejným společným časováním. Puštění přímo na kartu nebo na část cesty (drobečkové navigace) zkopíruje / přesune do té složky se stejnými pravidly Ctrl / Shift a nabídkou pravého tlačítka jako puštění do seznamu; část s aktuální složkou ukáže \"nelze\". Karty složky-ducha gitu a karta čištění disku soubory nepřijmou ani se nepřepnou.\n\n### Opravy\n\n- **Nad bublinou tažení se neukáže nápověda karty**: při tažení souborů nad kartou se po chvíli přes bublinu \"Přesunout / Kopírovat do\" ukázala nápověda s plnou cestou karty. Při tažení je teď jedinou nápovědou bublina tažení.\n- **Kontextová nabídka po dočtení položek shellu neposkočí**: položky rozšíření shellu (7-Zip, WinRAR, Odeslat, Git...) se načítají na pozadí až po otevření nabídky; jejich příchod změnil výšku nabídky a nabíd",
   "package": {
-    "url": "https://github.com/inferius/MagnumOpus-releases/releases/download/v0.1.0-beta.8/MagnumOpus-0.1.0-beta.8.zip",
-    "size": 147607247,
-    "sha256": "408d3d0e14c84ef2b2930e1cc10ad34054985011d60c6f44980705e781e8c767"
+    "url": "https://github.com/inferius/MagnumOpus-releases/releases/download/v0.1.0-beta.8.dev.1/MagnumOpus-0.1.0-beta.8.dev.1.zip",
+    "size": 147959444,
+    "sha256": "7ee5d5d953d86b8b773db520d63cf0e8864642c1efa66b26c0e6358ce804710a"
   }
 }
