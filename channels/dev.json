@@ -1,13 +1,13 @@
 {
-  "version": "0.1.0-beta.8.dev.3",
+  "version": "0.1.0-beta.8.dev.4",
   "channel": "dev",
-  "published": "2026-12-04T17:32:26Z",
+  "published": "2026-12-05T02:01:27Z",
   "min_version": "",
-  "notes_url": "https://github.com/inferius/MagnumOpus-releases/releases/tag/v0.1.0-beta.8.dev.3",
+  "notes_url": "https://github.com/inferius/MagnumOpus-releases/releases/tag/v0.1.0-beta.8.dev.4",
   "notes": "### Nove\n\n- **Přehlednější Nastavení**: volby jsou rozdělené do menších stránek podle témat. Nové stránky **Ikony a lišta**, **Hledání a velikosti**, **View: média a texty**, **Příkazový řádek**, **Windows a integrace** (výchozí správce souborů, dialogy Otevřít / Uložit jiných aplikací, MagnumOpus View ve Windows) a **Aktualizace a soukromí**; **Servery a sítě** mají na jedné stránce seznam serverů i všechny volby o serverech a svázaných složkách; **Zkratky** jsou v bloku Základ a **Výkon > Mezipaměti** sdružuje mezipaměť výpisů složek i miniatur s odkazem do Úložiště. Technické volby jsou na konci stránky sbalené pod **Pokročilé** (hledání a stránka Změněné je ukazují vždy a rozbalovač hlásí, kolik je jich změněných). Nejasné názvy dostaly srozumitelnější (např. dvě stejně pojmenované volby \"Ptát se před přesunem do koše\"). Nic neubylo a uložené hodnoty zůstávají; výchozí nahrávání upravených souborů ze serverů je teď jen přepínač (dřív i druhý ovladač nad seznamem serverů).\n- **Hledání v Nastavení rozumí obecným slovům**: každá stránka i volba má klíčová slova česky i anglicky (cache, mezipaměť, ftp, server, zkratka, klávesa, téma, barvy...) a prohledávají se i stránky Zkratky, S",
   "package": {
-    "url": "https://github.com/inferius/MagnumOpus-releases/releases/download/v0.1.0-beta.8.dev.3/MagnumOpus-0.1.0-beta.8.dev.3.zip",
-    "size": 148842874,
-    "sha256": "312eff1d066f4192c94eff566c1bcf3d67e36f5175e1f686b5bea690711c6a5a"
+    "url": "https://github.com/inferius/MagnumOpus-releases/releases/download/v0.1.0-beta.8.dev.4/MagnumOpus-0.1.0-beta.8.dev.4.zip",
+    "size": 148848114,
+    "sha256": "31c96cf6762c32a203e82128cf428fd8d898610e16ff5c87d46592283f77d5af"
   }
 }
