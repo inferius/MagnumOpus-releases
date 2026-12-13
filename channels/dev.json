@@ -1,13 +1,13 @@
 {
-  "version": "0.1.0-beta.8.dev.6",
+  "version": "0.1.0-beta.8.dev.7",
   "channel": "dev",
-  "published": "2026-12-09T11:34:25Z",
+  "published": "2026-12-13T11:46:31Z",
   "min_version": "",
-  "notes_url": "https://github.com/inferius/MagnumOpus-releases/releases/tag/v0.1.0-beta.8.dev.6",
-  "notes": "### Nove\n\n- **Vypnutý server se ozve do dvou sekund**: při otevření `\\\\server\\...` nebo namapovaného síťového disku aplikace souběžně s výpisem ověří, jestli server odpovídá (překlad jména a TCP spojení na port 445, bez přihlášení a bez posílání čehokoli). Když do 2 s neodpoví, spojení odmítne, není dosažitelný nebo jeho název nejde přeložit, objeví se hned důvod a **Zkusit znovu** místo kolečka na desítky sekund. Výpis se neruší: když nakonec uspěje (pomalá VPN, soubory offline), obsah hlášku sám nahradí; když selže, ukáže se obvyklé vysvětlení chyby bez druhého čekání. Namapované síťové disky, jejichž server neodpovídá, jsou v postranním panelu a v Tomto počítači zeslabené s důvodem v nápovědě a jejich volné místo se nezjišťuje. Ověřuje se jen při zobrazení nebo obnovení (F5, Tento počítač), nikdy pravidelně, takže uspaný NAS nebudí. Sdílení WSL, WebDAV, virtuálních strojů a vzdálené plochy se nemění.\n- **Přehlednější Nastavení**: volby jsou rozdělené do menších stránek podle témat. Nové stránky **Ikony a lišta**, **Hledání a velikosti**, **View: média a texty**, **Příkazový řádek**, **Windows a integrace** (výchozí správce souborů, dialogy Otevřít / Uložit jiných aplikací, Magnu",
+  "notes_url": "https://github.com/inferius/MagnumOpus-releases/releases/tag/v0.1.0-beta.8.dev.7",
+  "notes": "### Nove\n\n- **[mo-view] Výkresy CAD (DXF)**: soubory `.dxf` (textové i binární) se otevřou jako ostrý vektorový výkres - úsečky, oblouky, kružnice, elipsy, polyline s vypouklí, splajny, text a víceřádkový text, bloky s vnořenými vloženími, šrafy a plné výplně, kóty, vrstvy (vypnuté a zmrazené se nekreslí), typy čar, barvy ACI i pravé barvy. Kolečko přibližuje kolem kurzoru, tažení posouvá, `Home`, `0` nebo dvojklik vloží výkres do okna; pozadí sleduje světlý nebo tmavý motiv (bílé a černé čáry se prohodí, aby byly vidět). Soubor čte vlastní čtečka s limity na počet prvků, bodů, vnoření, paměť a čas, takže poškozený nebo zlomyslný soubor skončí hláškou nebo kratším výkresem, ne dlouhým zamrznutím (čtečka zatím běží v procesu aplikace, ne v izolovaném hostiteli). DWG, listy papíru a tisk zatím nejsou.\n- **Výkresy CAD (DXF) v náhledu a miniaturách**: náhled v Průzkumníku a miniatury ukazují výkresy `.dxf` (náhled se přibližuje kolečkem a posouvá tažením, miniatura je vždy na světlém pozadí).\n- **[mo-view] Přehrávání disků Blu-ray a DVD**: složka s `BDMV` nebo `VIDEO_TS` (i nadřazená, např. `Film (1991)\\BDMV`) se přehraje jako disk - prohlížeč si sám přečte playlisty (`.mpls`) nebo sou",
   "package": {
-    "url": "https://github.com/inferius/MagnumOpus-releases/releases/download/v0.1.0-beta.8.dev.6/MagnumOpus-0.1.0-beta.8.dev.6.zip",
-    "size": 148956028,
-    "sha256": "721c4e195f43c1649a3e4414bbce3cf2a40ebbaded1ffe48acdc0811f804c733"
+    "url": "https://github.com/inferius/MagnumOpus-releases/releases/download/v0.1.0-beta.8.dev.7/MagnumOpus-0.1.0-beta.8.dev.7.zip",
+    "size": 150195986,
+    "sha256": "4b2043310dcf551060783b8faafd8e3a1697f71acb064c804294b6715204bd17"
   }
 }
