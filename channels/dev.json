@@ -1,13 +1,13 @@
 {
-  "version": "0.1.0-beta.8.dev.7",
+  "version": "0.1.0-beta.8.dev.8",
   "channel": "dev",
-  "published": "2026-12-13T11:46:31Z",
+  "published": "2026-12-15T08:56:14Z",
   "min_version": "",
-  "notes_url": "https://github.com/inferius/MagnumOpus-releases/releases/tag/v0.1.0-beta.8.dev.7",
+  "notes_url": "https://github.com/inferius/MagnumOpus-releases/releases/tag/v0.1.0-beta.8.dev.8",
   "notes": "### Nove\n\n- **[mo-view] Výkresy CAD (DXF)**: soubory `.dxf` (textové i binární) se otevřou jako ostrý vektorový výkres - úsečky, oblouky, kružnice, elipsy, polyline s vypouklí, splajny, text a víceřádkový text, bloky s vnořenými vloženími, šrafy a plné výplně, kóty, vrstvy (vypnuté a zmrazené se nekreslí), typy čar, barvy ACI i pravé barvy. Kolečko přibližuje kolem kurzoru, tažení posouvá, `Home`, `0` nebo dvojklik vloží výkres do okna; pozadí sleduje světlý nebo tmavý motiv (bílé a černé čáry se prohodí, aby byly vidět). Soubor čte vlastní čtečka s limity na počet prvků, bodů, vnoření, paměť a čas, takže poškozený nebo zlomyslný soubor skončí hláškou nebo kratším výkresem, ne dlouhým zamrznutím (čtečka zatím běží v procesu aplikace, ne v izolovaném hostiteli). DWG, listy papíru a tisk zatím nejsou.\n- **Výkresy CAD (DXF) v náhledu a miniaturách**: náhled v Průzkumníku a miniatury ukazují výkresy `.dxf` (náhled se přibližuje kolečkem a posouvá tažením, miniatura je vždy na světlém pozadí).\n- **[mo-view] Přehrávání disků Blu-ray a DVD**: složka s `BDMV` nebo `VIDEO_TS` (i nadřazená, např. `Film (1991)\\BDMV`) se přehraje jako disk - prohlížeč si sám přečte playlisty (`.mpls`) nebo sou",
   "package": {
-    "url": "https://github.com/inferius/MagnumOpus-releases/releases/download/v0.1.0-beta.8.dev.7/MagnumOpus-0.1.0-beta.8.dev.7.zip",
-    "size": 150195986,
-    "sha256": "4b2043310dcf551060783b8faafd8e3a1697f71acb064c804294b6715204bd17"
+    "url": "https://github.com/inferius/MagnumOpus-releases/releases/download/v0.1.0-beta.8.dev.8/MagnumOpus-0.1.0-beta.8.dev.8.zip",
+    "size": 150927378,
+    "sha256": "0ed554504e7b22f277384837dc3894682693d100fa4460707cdfa2355531c3f9"
   }
 }
