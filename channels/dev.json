@@ -1,13 +1,13 @@
 {
-  "version": "0.1.0-beta.8.dev.9",
+  "version": "0.1.0-beta.8.dev.10",
   "channel": "dev",
-  "published": "2026-12-18T17:15:14Z",
+  "published": "2026-12-19T15:15:31Z",
   "min_version": "",
-  "notes_url": "https://github.com/inferius/MagnumOpus-releases/releases/tag/v0.1.0-beta.8.dev.9",
+  "notes_url": "https://github.com/inferius/MagnumOpus-releases/releases/tag/v0.1.0-beta.8.dev.10",
   "notes": "### Nove\n\n- **Seriál jako playlist**: **Přehrát od dílu N**, **Přehrát řadu** a **Přehrát vybrané** na dlaždici seriálu otevřou dočasný playlist `.m3u8` ve vašem přehrávači (nebo v MagnumOpus View); výchozí volí nastavení **Přehrávač seriálu**. Podrobnosti v dokumentaci Knihovny složek.\n- **[mo-view] Playlist `--playlist <soubor.m3u8>`**: prohlížeč přehraje seznam souborů z `.m3u8`, s dalším a předchozím dílem a automatickým dalším po dohrání; z cizích playlistů nenačítá adresy.\n- **Knihovna Filmy a seriály**: knihovna druhu **Filmy a seriály** ukáže filmy jako mřížku plakátů; verze téhož filmu jsou jedna dlaždice s kartou, která je porovná. Soubory zůstávají na místě, nic se nestahuje z internetu a **Smazat horší verzi** po potvrzení přesune do Koše jen jeden pojmenovaný soubor. Podrobnosti v dokumentaci Knihovny složek.\n- **Údaje o filmech z internetu (TMDB), ve výchozím stavu vypnuto**: po dialogu souhlasu, který přesně vyjmenuje, co se posílá (název a rok z názvu souboru, jazyk, váš klíč API - nikdy cesty, jména složek, disků ani uživatele, velikosti ani otisky), umí Nastavení > Aktualizace a soukromí stáhnout z themoviedb.org děj, žánry a plakáty filmů v knihovnách Filmy a ser",
   "package": {
-    "url": "https://github.com/inferius/MagnumOpus-releases/releases/download/v0.1.0-beta.8.dev.9/MagnumOpus-0.1.0-beta.8.dev.9.zip",
-    "size": 152784607,
-    "sha256": "f81acca2873f38a3f8704ab833cbbe9181747f26913ae7644066816aa299a84a"
+    "url": "https://github.com/inferius/MagnumOpus-releases/releases/download/v0.1.0-beta.8.dev.10/MagnumOpus-0.1.0-beta.8.dev.10.zip",
+    "size": 152903479,
+    "sha256": "baa3955cef088d683951f5641c5a76c687fcd282da45da90e3f53afd40b8c916"
   }
 }
