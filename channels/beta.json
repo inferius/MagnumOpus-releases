@@ -1,13 +1,13 @@
 {
-  "version": "0.1.0-beta.8",
+  "version": "0.1.0-beta.9",
   "channel": "beta",
-  "published": "2026-12-01T22:44:34Z",
+  "published": "2026-12-28T21:25:34Z",
   "min_version": "",
-  "notes_url": "https://github.com/inferius/MagnumOpus-releases/releases/tag/v0.1.0-beta.8",
-  "notes": "### Nove\n- **Nahlásit chybu přímo z aplikace**: hlavní nabídka -> **Nahlásit chybu…** (také odkaz\n  v okně O aplikaci, příkaz v paletě a v beta a vývojových verzích ikona brouka v liště\n  záložek) otevře dialog s názvem, popisem a přílohami: údaje o aplikaci a systému, poslední\n  pád a snímek okna aplikace (výchozí vypnutý, vidí ho jen vývojář). **Zobrazit** ukáže přesně\n  to, co se odešle; cesty, jména souborů a jméno uživatele se z příloh odstraní. Hlášení je\n  veřejné na GitHubu, po odeslání dostanete číslo a odkaz na stránku sledování na webu. Bez\n  připojení jde hlášení zkusit znovu, odeslat později (odejde při dalším startu) nebo otevřít\n  předvyplněné na GitHubu.\n- **Hlášení po pádu**: když spadne nebo zamrzne kterákoli aplikace MagnumOpus (i prohlížeč,\n  porovnání, kopírování nebo pomocný proces náhledů), Explorer se při dalším startu nebo při\n  aktivaci okna zeptá, zda chybu odeslat. Pozná to ze záznamů aplikací a z Protokolu událostí\n  Windows, bez důkazu se neptá. Stejné pády se slučují do jednoho hlášení; když je chyba\n  v novější verzi opravená, dialog nabídne aktualizaci. Dotaz vypne **Nikdy se neptat** nebo",
+  "notes_url": "https://github.com/inferius/MagnumOpus-releases/releases/tag/v0.1.0-beta.9",
+  "notes": "### Nove\n\n- **Slova pro hledání v kontextových nabídkách**: psaní v nabídce pravého tlačítka teď najde položky i podle skrytých slov, nejen podle názvu - `zip` najde **Komprimovat do**, `usb` nebo `iso` **Zapsat na flashku nebo kartu**, `cmd` **Otevřít terminál zde** (česká i anglická slova, od začátku slova, bez ohledu na velikost písmen a diakritiku, aspoň dvě písmena). Položky nalezené názvem zůstávají nahoře, nalezené jen přes slovo jsou pod nimi a slovo je vidět vedle nich. V **Nastavení > Kontextové nabídky** si ke kterékoli položce přidáte vlastní slova, i k položkám Windows a jiných programů a k těm svým; ukládají se, exportují a obnovují spolu s úpravami nabídek. Stejná slova používá i paleta příkazů.\n- **Hromadné přejmenování ve vlastním okně**: F2 na více položkách otevře samostatné okno, které přesunete třeba na druhý monitor, a MagnumOpus jde dál používat - procházet, prohlížet fotky nebo otevřít přejmenování pro další výběr. Seznam se řídí diskem: soubor, který mezitím přejmenoval nebo smazal jiný program, se aktualizuje nebo označí, a když se těsně před přejmenováním něco změní, nic se nespustí, dokud to nepotvrdíte znovu. Další soubory přidáte přetažením do okna. Na",
   "package": {
-    "url": "https://github.com/inferius/MagnumOpus-releases/releases/download/v0.1.0-beta.8/MagnumOpus-0.1.0-beta.8.zip",
-    "size": 147607247,
-    "sha256": "408d3d0e14c84ef2b2930e1cc10ad34054985011d60c6f44980705e781e8c767"
+    "url": "https://github.com/inferius/MagnumOpus-releases/releases/download/v0.1.0-beta.9/MagnumOpus-0.1.0-beta.9.zip",
+    "size": 182555132,
+    "sha256": "9870ccfbc4dc4b30904d1f5d2cf500145c6d3d3685e86fd3fdfc05969769e43b"
   }
 }

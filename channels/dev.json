@@ -1,13 +1,13 @@
 {
-  "version": "0.1.0-beta.8.dev.18",
+  "version": "0.1.0-beta.9",
   "channel": "dev",
-  "published": "2026-12-28T08:22:54Z",
+  "published": "2026-12-28T21:25:35Z",
   "min_version": "",
-  "notes_url": "https://github.com/inferius/MagnumOpus-releases/releases/tag/v0.1.0-beta.8.dev.18",
-  "notes": "### Nove\n\n- **Hromadné přejmenování ve vlastním okně**: F2 na více položkách otevře samostatné okno, které přesunete třeba na druhý monitor, a MagnumOpus jde dál používat - procházet, prohlížet fotky nebo otevřít přejmenování pro další výběr. Seznam se řídí diskem: soubor, který mezitím přejmenoval nebo smazal jiný program, se aktualizuje nebo označí, a když se těsně před přejmenováním něco změní, nic se nespustí, dokud to nepotvrdíte znovu. Další soubory přidáte přetažením do okna. Načítání obsahu složek ukazuje počet, jde zrušit a zvládne až 200 000 položek. Zavření okna, konec aplikace i vypnutí Windows se zeptají jen tehdy, když máte ručně upravená jména nebo změněný text; soubory mezitím vyměněné za jiné se přeskočí a v seznamu je to vidět.\n- **Převod animací zůstane animací**: **Převést obrázky** udělá z animovaného GIF, APNG, WebP nebo AVIF animovaný GIF, PNG (APNG), WebP nebo AVIF se všemi snímky, délkami snímků, počtem opakování a průhledností (délky 0-10 ms se uloží tak, jak je přehrávají prohlížeče, 100 ms). Volba **Zachovat animaci** (výchozí zapnutá) se ukáže jen tehdy, když je mezi vybranými soubory animace a cíl ji umí uložit. Cíl bez animace (JPEG, TIFF...) a JPEG X",
+  "notes_url": "https://github.com/inferius/MagnumOpus-releases/releases/tag/v0.1.0-beta.9",
+  "notes": "### Nove\n\n- **Slova pro hledání v kontextových nabídkách**: psaní v nabídce pravého tlačítka teď najde položky i podle skrytých slov, nejen podle názvu - `zip` najde **Komprimovat do**, `usb` nebo `iso` **Zapsat na flashku nebo kartu**, `cmd` **Otevřít terminál zde** (česká i anglická slova, od začátku slova, bez ohledu na velikost písmen a diakritiku, aspoň dvě písmena). Položky nalezené názvem zůstávají nahoře, nalezené jen přes slovo jsou pod nimi a slovo je vidět vedle nich. V **Nastavení > Kontextové nabídky** si ke kterékoli položce přidáte vlastní slova, i k položkám Windows a jiných programů a k těm svým; ukládají se, exportují a obnovují spolu s úpravami nabídek. Stejná slova používá i paleta příkazů.\n- **Hromadné přejmenování ve vlastním okně**: F2 na více položkách otevře samostatné okno, které přesunete třeba na druhý monitor, a MagnumOpus jde dál používat - procházet, prohlížet fotky nebo otevřít přejmenování pro další výběr. Seznam se řídí diskem: soubor, který mezitím přejmenoval nebo smazal jiný program, se aktualizuje nebo označí, a když se těsně před přejmenováním něco změní, nic se nespustí, dokud to nepotvrdíte znovu. Další soubory přidáte přetažením do okna. Na",
   "package": {
-    "url": "https://github.com/inferius/MagnumOpus-releases/releases/download/v0.1.0-beta.8.dev.18/MagnumOpus-0.1.0-beta.8.dev.18.zip",
-    "size": 181960018,
-    "sha256": "e5187eb615d3145353377bc3bbd7283369f2a7df97effc4eed4a7b3e12da5892"
+    "url": "https://github.com/inferius/MagnumOpus-releases/releases/download/v0.1.0-beta.9/MagnumOpus-0.1.0-beta.9.zip",
+    "size": 182555132,
+    "sha256": "9870ccfbc4dc4b30904d1f5d2cf500145c6d3d3685e86fd3fdfc05969769e43b"
   }
 }
