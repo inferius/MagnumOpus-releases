@@ -1,13 +1,13 @@
 {
-  "version": "0.1.0-beta.8.dev.15",
+  "version": "0.1.0-beta.8.dev.18",
   "channel": "dev",
-  "published": "2026-12-22T20:09:55Z",
+  "published": "2026-12-28T08:22:54Z",
   "min_version": "",
-  "notes_url": "https://github.com/inferius/MagnumOpus-releases/releases/tag/v0.1.0-beta.8.dev.15",
-  "notes": "### Nove\n\n- **Seriál jako playlist**: **Přehrát od dílu N**, **Přehrát řadu** a **Přehrát vybrané** na dlaždici seriálu otevřou dočasný playlist `.m3u8` ve vašem přehrávači (nebo v MagnumOpus View); výchozí volí nastavení **Přehrávač seriálu**. Podrobnosti v dokumentaci Knihovny složek.\n- **[mo-view] Playlist `--playlist <soubor.m3u8>`**: prohlížeč přehraje seznam souborů z `.m3u8`, s dalším a předchozím dílem a automatickým dalším po dohrání; z cizích playlistů nenačítá adresy.\n- **Knihovna Filmy a seriály**: knihovna druhu **Filmy a seriály** ukáže filmy jako mřížku plakátů; verze téhož filmu jsou jedna dlaždice s kartou, která je porovná. Soubory zůstávají na místě, nic se nestahuje z internetu a **Smazat horší verzi** po potvrzení přesune do Koše jen jeden pojmenovaný soubor. Podrobnosti v dokumentaci Knihovny složek.\n- **Údaje o filmech z internetu (TMDB), ve výchozím stavu vypnuto**: po dialogu souhlasu, který přesně vyjmenuje, co se posílá (název a rok z názvu souboru, jazyk, váš klíč API - nikdy cesty, jména složek, disků ani uživatele, velikosti ani otisky), umí Nastavení > Aktualizace a soukromí stáhnout z themoviedb.org děj, žánry a plakáty filmů v knihovnách Filmy a ser",
+  "notes_url": "https://github.com/inferius/MagnumOpus-releases/releases/tag/v0.1.0-beta.8.dev.18",
+  "notes": "### Nove\n\n- **Hromadné přejmenování ve vlastním okně**: F2 na více položkách otevře samostatné okno, které přesunete třeba na druhý monitor, a MagnumOpus jde dál používat - procházet, prohlížet fotky nebo otevřít přejmenování pro další výběr. Seznam se řídí diskem: soubor, který mezitím přejmenoval nebo smazal jiný program, se aktualizuje nebo označí, a když se těsně před přejmenováním něco změní, nic se nespustí, dokud to nepotvrdíte znovu. Další soubory přidáte přetažením do okna. Načítání obsahu složek ukazuje počet, jde zrušit a zvládne až 200 000 položek. Zavření okna, konec aplikace i vypnutí Windows se zeptají jen tehdy, když máte ručně upravená jména nebo změněný text; soubory mezitím vyměněné za jiné se přeskočí a v seznamu je to vidět.\n- **Převod animací zůstane animací**: **Převést obrázky** udělá z animovaného GIF, APNG, WebP nebo AVIF animovaný GIF, PNG (APNG), WebP nebo AVIF se všemi snímky, délkami snímků, počtem opakování a průhledností (délky 0-10 ms se uloží tak, jak je přehrávají prohlížeče, 100 ms). Volba **Zachovat animaci** (výchozí zapnutá) se ukáže jen tehdy, když je mezi vybranými soubory animace a cíl ji umí uložit. Cíl bez animace (JPEG, TIFF...) a JPEG X",
   "package": {
-    "url": "https://github.com/inferius/MagnumOpus-releases/releases/download/v0.1.0-beta.8.dev.15/MagnumOpus-0.1.0-beta.8.dev.15.zip",
-    "size": 154005135,
-    "sha256": "a99cf2e9b824590612253ffae64cf1e72f7b5c7f289f198d983282d2011484ca"
+    "url": "https://github.com/inferius/MagnumOpus-releases/releases/download/v0.1.0-beta.8.dev.18/MagnumOpus-0.1.0-beta.8.dev.18.zip",
+    "size": 181960018,
+    "sha256": "e5187eb615d3145353377bc3bbd7283369f2a7df97effc4eed4a7b3e12da5892"
   }
 }
