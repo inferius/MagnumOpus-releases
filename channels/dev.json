@@ -1,13 +1,13 @@
 {
-  "version": "0.1.0-beta.9.dev.2",
+  "version": "0.1.0-beta.9.dev.3",
   "channel": "dev",
-  "published": "2026-12-29T08:45:06Z",
+  "published": "2026-12-30T20:58:47Z",
   "min_version": "",
-  "notes_url": "https://github.com/inferius/MagnumOpus-releases/releases/tag/v0.1.0-beta.9.dev.2",
-  "notes": "### Nove\n\n- **Uložené volby na jednom místě**: **Nastavení > Uložené volby** ukazuje všechny dotazy, na které se aplikace už neptá, protože jste zaškrtli **Příště se neptat** nebo odpověď uložili - mazání a přejmenování, stejná jména, nahrávání na servery, Git a hlášení pádů. U každého jde odpověď změnit nebo se nechat znovu ptát, případně znovu ptát na všechno, a **Vrátit zpět** to zruší. Odkaz je přímo v dotazech i ve zprávě po uložení volby. V seznamu jsou jen dotazy, které jsou právě vypnuté.\n- **[mo-copy] Jména z archivu, která se liší jen velikostí písmen**: když archiv obsahuje třeba `Pes.jpg` i `pes.jpg`, které Windows bere jako jedno jméno, okno kopírování se před rozbalením, kopií nebo přesunem zeptá, co s nimi, a ukáže výsledek: druhý přejmenovat podle vašeho vzoru, nechat jen větší nebo novější, vynechat oba, nebo rozhodnout u každého zvlášť. Nic se nepřepíše a při přesunu zůstane v archivu vše, co se nerozbalilo. S **Uložit vždy** se příště neptá a jen oznámí, co udělalo.\n\n### Opravy\n\n- **Ponechat oba i u velmi dlouhých jmen**: když se jméno s číslem nevejde do 255 znaků, zkrátí se jméno, ne číslo. Dřív kopie takového souboru skončila chybou (nebo se s vlastním vzorem ",
+  "notes_url": "https://github.com/inferius/MagnumOpus-releases/releases/tag/v0.1.0-beta.9.dev.3",
+  "notes": "### Nove\n\n- **Uložené volby na jednom místě**: **Nastavení > Uložené volby** ukazuje všechny dotazy, na které se aplikace už neptá, protože jste zaškrtli **Příště se neptat** nebo odpověď uložili - mazání a přejmenování, stejná jména, nahrávání na servery, Git a hlášení pádů. U každého jde odpověď změnit nebo se nechat znovu ptát, případně znovu ptát na všechno, a **Vrátit zpět** to zruší. Odkaz je přímo v dotazech i ve zprávě po uložení volby. V seznamu jsou jen dotazy, které jsou právě vypnuté.\n- **[mo-copy] Jména z archivu, která se liší jen velikostí písmen**: když archiv obsahuje třeba `Pes.jpg` i `pes.jpg`, které Windows bere jako jedno jméno, okno kopírování se před rozbalením, kopií nebo přesunem zeptá, co s nimi, a ukáže výsledek: druhý přejmenovat podle vašeho vzoru, nechat jen větší nebo novější, vynechat oba, nebo rozhodnout u každého zvlášť. Nic se nepřepíše a při přesunu zůstane v archivu vše, co se nerozbalilo. S **Uložit vždy** se příště neptá a jen oznámí, co udělalo.\n- **Odblokovat soubory z internetu**: nový příkaz v nabídce pravého tlačítka odstraní značku z vybraných souborů i celých složek, takže Windows před spuštěním nevarují.",
   "package": {
-    "url": "https://github.com/inferius/MagnumOpus-releases/releases/download/v0.1.0-beta.9.dev.2/MagnumOpus-0.1.0-beta.9.dev.2.zip",
-    "size": 183096954,
-    "sha256": "fcfa7a646e332b5d27cf4416a932d982a9cff3b152856e9ae10d173807f1dcab"
+    "url": "https://github.com/inferius/MagnumOpus-releases/releases/download/v0.1.0-beta.9.dev.3/MagnumOpus-0.1.0-beta.9.dev.3.zip",
+    "size": 183106064,
+    "sha256": "ac80a544ad04bf34905c5ca2c76fbab11b913f241f54de3e196202d14a264ea7"
   }
 }
